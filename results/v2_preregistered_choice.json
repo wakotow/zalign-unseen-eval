@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-16 22:46:27",
+  "tuning_stats": {
+    "zalign": {
+      "mean_delta": 0.005767130779367417,
+      "wins": 18,
+      "n": 32,
+      "worst_delta": -0.01632160451017184
+    },
+    "v2_prom": {
+      "mean_delta": 0.002841986107415456,
+      "wins": 17,
+      "n": 32,
+      "worst_delta": -0.02128236511633197
+    },
+    "v2_damp": {
+      "mean_delta": 0.0025212390862738646,
+      "wins": 20,
+      "n": 32,
+      "worst_delta": -0.0168371965482369
+    },
+    "v2_full": {
+      "mean_delta": 0.003210018610087604,
+      "wins": 18,
+      "n": 32,
+      "worst_delta": -0.01959652125918221
+    }
+  },
+  "locked_best_v2": "v2_damp",
+  "spatial_both_v2_tuning_mean_delta": 0.002107329392402199
+}
